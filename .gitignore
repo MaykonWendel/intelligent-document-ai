@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Uploads locais
+uploads/
+*.pdf
+*.docx
+
+# IDE / Sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
