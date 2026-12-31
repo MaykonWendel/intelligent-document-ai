@@ -6,3 +6,6 @@ asyncpg
 pgvector
 redis
 python-dotenv
+pyjwt
+bcrypt
+email-validator
