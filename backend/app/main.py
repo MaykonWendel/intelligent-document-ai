@@ -9,6 +9,7 @@ from app.core.database import AsyncSessionLocal
 from app.core.init_db import init_db
 from app.core.redis_client import check_redis
 from app.api.auth import router as auth_router
+from app.api.documents import router as documents_router
 
 
 @asynccontextmanager
@@ -35,6 +36,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 app.include_router(auth_router)
+app.include_router(documents_router)
 
 
 @app.get("/", tags=["Root"])

@@ -9,3 +9,8 @@ python-dotenv
 pyjwt
 bcrypt
 email-validator
+python-multipart
+pypdf
+python-docx
+langchain-text-splitters
+google-genai
